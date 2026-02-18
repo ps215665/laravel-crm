@@ -241,7 +241,3 @@ php artisan test --coverage
 | `php artisan test`         | Run test suite                      |
 
 ---
-
-## 📄 License
-
-This project is proprietary software.
